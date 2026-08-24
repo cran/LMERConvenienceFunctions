@@ -1,6 +1,6 @@
-c88b7164e8af9f2dc6e110139257db6f *DESCRIPTION
+334385e176b538ef1a6325d5f8f86cad *DESCRIPTION
 0d1c90a12d68b515e012de55d8e03523 *NAMESPACE
-f3d4670af1e905884c18a41b3d975801 *NEWS
+48d08200e2dac2c31da9b1fcbcd1fd9d *NEWS
 59b2e81d0248c1254e54491693ff21f1 *R/adjust.se.R
 1ce1d7b00b78f73ee8911abf8621f89a *R/bfFixefLMER_F.fnc.R
 b8d3fbfbb055355b0ae414d6113df303 *R/bfFixefLMER_t.fnc.R
@@ -40,6 +40,6 @@ a6fbfaee3054356cb929b0957af38a9a *man/plotDensity3d.fnc.Rd
 bd7edb340613501012caae4640953990 *man/plotLMER.fnc.Rd
 aef397d743ea7644ace368a3b841ab5a *man/plotLMER3d.fnc.Rd
 8263e7cbafba1f82a9228506f671df28 *man/plotRaw3d.fnc.Rd
-0999bf9c914878470d0f3b10c86e4aa3 *man/relLik.Rd
+b41b20555985accbb90ab8248ceb009d *man/relLik.Rd
 c001dc4f67aac4de31388de8c86af63f *man/romr.fnc.Rd
 2b1617e8ddb675476c7737a7f2ce781c *man/summary.mcposthoc.Rd

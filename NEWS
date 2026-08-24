@@ -254,9 +254,9 @@ to directory ``temp.dir'' in functions ``bfFixefLMER_F.fnc'',
 functions ``bfFixefLMER_F.fnc'', ``bfFixefLMER_t.fnc'', 
 ``ffRanefLMER.fnc'', and ``fitLMER.fnc'' (before version 1.5.2,
 these arguments had ``as.character()'' as a default).
-* Column ``expl.dev.'' in function ``pamer.fnc'' now lists the 
-percentage explained (which is simply the value returned in version
-1.5 times 100). 
+* Column ``expl.dev.'' in function ``pamer.fnc'' now
+lists the percentage explained (which is simply the value
+returned in version 1.5 times 100). 
 
 --------------------
 version 1.5
